@@ -50,8 +50,8 @@ function wire(){try{updateTheme(localStorage.getItem('shan-theme')||(window.matc
 // Project screenshots are declared directly in projects.json; no async image gate.
 async function loadProjects(){try{const res=await fetch('projects.json',{cache:'no-store'});if(!res.ok)throw Error(`HTTP ${res.status}`);projects=await res.json();if(!Array.isArray(projects)||!projects.length)throw Error('No projects');renderProjects();const requested=new URL(location.href).searchParams.get('project');if(requested&&projects.some(p=>p.id===requested))openProject(requested,false);}catch(err){$('#projectsGrid').innerHTML=`<div class="loading-projects">Project list could not be loaded. <a href="https://github.com/ShanShahidAI?tab=repositories" target="_blank" rel="noopener noreferrer">Browse GitHub repositories instead ↗</a></div>`;console.error(err)}}
 wire();
-$('#expandCourses').addEventListener('click',()=>$('.course-detail').forEach(x=>x.open=true));
-$('#collapseCourses').addEventListener('click',()=>$('.course-detail').forEach(x=>x.open=false));
-$('[data-copy-id]').forEach(b=>b.addEventListener('click',()=>copyText(b.dataset.copyId,'Credential ID copied')));
-if(!reduceMotion&&'IntersectionObserver' in window){const motionObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('motion-enter');motionObserver.unobserve(e.target)}}),{threshold:.12});$('.hero-left,.hero-right,.feature-tile,.academic-card,.course-detail,.certificate-card,.credential-detail,.milestone,.github-panel').forEach(el=>motionObserver.observe(el))}
+$('#expandCourses').addEventListener('click',()=>$$('.course-detail').forEach(x=>x.open=true));
+$('#collapseCourses').addEventListener('click',()=>$$('.course-detail').forEach(x=>x.open=false));
+$$('[data-copy-id]').forEach(b=>b.addEventListener('click',()=>copyText(b.dataset.copyId,'Credential ID copied')));
+if(!reduceMotion&&'IntersectionObserver' in window){const motionObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('motion-enter');motionObserver.unobserve(e.target)}}),{threshold:.12});$$('.hero-left,.hero-right,.feature-tile,.academic-card,.course-detail,.certificate-card,.credential-detail,.milestone,.github-panel').forEach(el=>motionObserver.observe(el))}
 loadProjects();
