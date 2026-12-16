@@ -53,15 +53,15 @@
   {
     "id": "dinesense",
     "title": "DineSense AI",
-    "short": "A local restaurant-review analyzer that separates trained sentiment classification from transparent rule-based aspect tagging.",
+    "short": "Restaurant-review intelligence using trained multilabel aspect detection and aspect-conditioned sentiment analysis.",
     "repository": "https://github.com/ShanShahidAI/dinesense-ai",
     "category": "ai",
     "status": "Academic build",
     "features": [
-      "TF-IDF sentiment classification with Logistic Regression and Naive Bayes evaluation",
-      "Rule-based Food, Service, Price and Ambience matching",
-      "Review analytics and suggestions in a Flask interface",
-      "Saved educational model, demo reviews, project report and presentation"
+      "TF-IDF-based trained aspect and sentiment model pipelines",
+      "SemEval 2014 restaurant review data with grouped internal splits",
+      "Six-view interface for review analysis, model evaluation and analytics",
+      "Rule-based advice, SQLite history, saved models and evaluation exports"
     ],
     "stack": [
       "Python",
@@ -69,75 +69,86 @@
       "scikit-learn",
       "TF-IDF",
       "NLP",
+      "SQLite",
       "JavaScript"
     ],
     "role": "AI semester project, group work with Muhammad Salman and Shaheryar Khan.",
     "media": [
       {
         "src": "assets/preview-dinesense.webp",
-        "caption": "Source-based project preview — not a screenshot of a running app",
+        "caption": "Earlier source-based illustration; not a screenshot of the current V2.0 app",
         "kind": "Source-based illustration"
       }
     ],
     "metrics": [
       {
-        "value": "120",
-        "label": "Hand-written educational review samples"
+        "value": "3,041",
+        "label": "Original labeled restaurant training sentences"
       },
       {
-        "value": "46.7%",
-        "label": "Held-out accuracy on demo data"
+        "value": "5",
+        "label": "Aspect categories"
+      },
+      {
+        "value": "8",
+        "label": "Tests reported in supplied build"
       }
     ],
-    "limitations": "The sample reviews are hand-written. Accuracy is not a real-world validation. Aspect tagging and suggestions are rules, not trained aspect-specific ML.",
+    "limitations": "Internal grouped evaluation is not the official SemEval benchmark. Sarcasm, rare labels and domain shift remain difficult; advice uses rules. English-only educational prototype. Dataset redistribution rights remain unverified.",
     "year": "2026",
     "featured": true,
-    "run": "Create a Python environment, pip install -r requirements.txt, python -m src.train, python app.py; open localhost:5000."
+    "run": "Install requirements.txt, then run python Layer3/app.py from the project root. Open http://127.0.0.1:5000. See README for training and evaluation."
   },
   {
     "id": "acadinsight",
     "title": "AcadInsight",
-    "short": "A student-performance analyzer with academic records, weighted assessments, attendance, GPA/CGPA calculations and charts.",
+    "short": "Student performance prediction and academic analytics using supervised ML, K-Means clustering and an interactive dashboard.",
     "repository": "https://github.com/ShanShahidAI/acadinsight-pfai",
     "category": "ai",
     "status": "Academic build",
     "features": [
-      "Manage example student records, subjects and assessment entries",
-      "Calculate weighted grades, attendance and estimated GPA/CGPA",
-      "Generate Pandas / Matplotlib reports and export CSV",
-      "Transparent rule-based student improvement advice",
-      "Editable demo grading bands and local data storage"
+      "Predict exam scores and project-specific performance categories",
+      "Compare classification and regression models using validation metrics",
+      "Explore learning-behavior clusters and what-if analysis",
+      "Twelve frontend views for dataset, predictions, attendance, GPA and reporting",
+      "Saved pipelines, figures, prediction exports and notebook"
     ],
     "stack": [
       "Python",
+      "scikit-learn",
       "NumPy",
       "pandas",
       "Matplotlib",
-      "HTML",
+      "Flask",
+      "SQLite",
       "JavaScript"
     ],
-    "role": "Programming for AI group project; proposal assigns Shan the NumPy, Pandas, statistics and reporting work.",
+    "role": "Collaborative PFAI project; Shan is assigned maintenance and review of Layer2 data and ML artifacts. Individual historical authorship is not independently reconstructed.",
     "media": [
       {
         "src": "assets/preview-acadinsight.webp",
-        "caption": "Source-based code preview — not a screenshot of the deployed dashboard",
+        "caption": "Earlier source-based illustration; not a screenshot of the current ML dashboard",
         "kind": "Source-based illustration"
       }
     ],
     "metrics": [
       {
-        "value": "9/9",
-        "label": "Tests passed in supplied historical report"
+        "value": "6,606",
+        "label": "Rows retained after cleaning in this repository"
       },
       {
-        "value": "7",
-        "label": "Documented interactive app sections"
+        "value": "3",
+        "label": "Saved winning ML pipelines"
+      },
+      {
+        "value": "12",
+        "label": "Documented frontend views"
       }
     ],
-    "limitations": "No predictive ML model; GPA policies and sample students are illustrative. Test results come from project documents.",
+    "limitations": "Educational dataset and project-specific grade bands; no causal claims or official university grade predictions. The independent models may disagree. Local prototype; latest tests not rerun during this audit.",
     "year": "2026",
     "featured": true,
-    "run": "From Code/: pip install -r requirements.txt, python app.py; open localhost:8765."
+    "run": "Install requirements.txt and run python Layer3/app.py from the project root. Open http://127.0.0.1:5000. See README for notebook and training."
   },
   {
     "id": "signal-city",
