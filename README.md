@@ -65,3 +65,7 @@ Navy/emerald theme, direct WhatsApp chat, achievements, updated project source l
 ## Academic progress
 
 Six subject collections with snapshot-based lab and assignment coverage, directly linked to their repositories. Counts are documented as conducted, supplied or unknown rather than inventing a completion denominator. Separate V4 deployment requested in ShanShahidAI Vercel team; old deployment retained.
+
+## V5 editorial refresh
+
+All 17 catalog entries and existing source assets retained. Adds featured bento grid, project sorting/reset, certificate viewer initialization fix, public GitHub refresh with fallback, and new responsive theme. Original portrait replacements, CV/ZIP refresh, and competition certificate image remain pending. Browser testing is required.
