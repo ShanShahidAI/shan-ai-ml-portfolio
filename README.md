@@ -9,7 +9,7 @@ Personal portfolio of **Shan**, BS Artificial Intelligence student at Riphah Int
 ## What is included
 
 - Responsive, accessible hero and authentic supplied portrait image
-- 15 source-grounded project / coursework entries (see `projects.json`)
+- 17 source-grounded project / coursework entries (see `projects.json`)
 - Category filters, keyword search and interactive detailed case studies
 - GitHub source references for **every** case-study entry
 - Real repo-generated screenshots / figures where available; source-based illustrations are **explicitly labeled** elsewhere
@@ -31,7 +31,7 @@ Visit `http://localhost:8000` (opening `index.html` as a `file://` document will
 
 ## Project sources and authenticity
 
-- Content and outcomes come from public GitHub repositories, their README documents and saved evaluation reports available in November 2026.
+- Content and outcomes come from public GitHub repositories, their README documents and saved evaluation reports available through December 2026.
 - Linked screenshot URLs point to **actual source repository output files** (when those files exist).
 - Code-study illustration images under `assets/preview-*.webp` are intentionally **not represented as application screenshots**.
 - Historical test reports are labelled historical and were not newly executed while constructing this portfolio.
@@ -52,8 +52,12 @@ Vanilla HTML/CSS/JavaScript. No third-party JS dependencies, backend, tracking, 
 
 ## Deployment
 
-Vercel project: `shan-ai-ml-portfolio`. The application is static and can also run on GitHub Pages or simple hosting. Contact form invokes the visitor's mail application, rather than implying backend delivery.
+Vercel project: `shan-ai-ml-portfolio`. The application is static and can also run on GitHub Pages or simple hosting. Contact form opens an email or WhatsApp draft; no direct backend delivery is claimed.
 
 ---
 
 This is an academic learning portfolio. Source repositories and linked documents remain the primary evidence for each technical claim.
+
+## V4 refresh
+
+Navy/emerald theme, direct WhatsApp chat, achievements, updated project source links and actual ML figure galleries. New user-supplied project screenshots and CV/ZIP refresh remain pending; production browser testing is required. Nexcon AMD is not presented as a verified achievement without evidence.

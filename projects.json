@@ -26,12 +26,12 @@
     "media": [
       {
         "src": "https://raw.githubusercontent.com/ShanShahidAI/smartpark-trace/main/Previews/desktop_ccp.png",
-        "caption": "Actual SmartPark TRACE desktop CCP screenshot",
+        "caption": "Actual SmartPark TRACE desktop CCP screenshot — historical capture, server connection error visible",
         "kind": "Real project artifact"
       },
       {
         "src": "https://raw.githubusercontent.com/ShanShahidAI/smartpark-trace/main/Previews/mobile_ccp.png",
-        "caption": "Actual SmartPark TRACE mobile CCP screenshot",
+        "caption": "Actual SmartPark TRACE mobile CCP screenshot — historical capture, server connection error visible",
         "kind": "Real project artifact"
       }
     ],
@@ -48,7 +48,9 @@
     "limitations": "Tests documented in repository are historical and have not been rerun for this portfolio update. Applications run locally; not a hosted parking service.",
     "year": "2026",
     "featured": true,
-    "run": "Standalone: run_cpp.bat with C++17 compiler. Web: setup_website.bat, then run_website.bat. See repository README."
+    "run": "Standalone: run_cpp.bat with C++17 compiler. Web: setup_website.bat, then run_website.bat. See repository README.",
+    "report": "https://github.com/ShanShahidAI/smartpark-trace/blob/main/Documentation/report/Project_Report.pdf",
+    "presentation": "https://github.com/ShanShahidAI/smartpark-trace/blob/main/Documentation/presentation/Presentation.pptx"
   },
   {
     "id": "dinesense",
@@ -75,6 +77,16 @@
     "role": "AI semester project, group work with Muhammad Salman and Shaheryar Khan.",
     "media": [
       {
+        "src": "https://raw.githubusercontent.com/ShanShahidAI/dinesense-ai/main/Layer2/figures/model_comparison.png",
+        "caption": "Actual saved model comparison",
+        "kind": "Real project artifact"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/ShanShahidAI/dinesense-ai/main/Layer2/figures/sentiment_distribution.png",
+        "caption": "Actual dataset sentiment distribution",
+        "kind": "Real project artifact"
+      },
+      {
         "src": "assets/preview-dinesense.webp",
         "caption": "Earlier source-based illustration; not a screenshot of the current V2.0 app",
         "kind": "Source-based illustration"
@@ -97,7 +109,9 @@
     "limitations": "Internal grouped evaluation is not the official SemEval benchmark. Sarcasm, rare labels and domain shift remain difficult; advice uses rules. English-only educational prototype. Dataset redistribution rights remain unverified.",
     "year": "2026",
     "featured": true,
-    "run": "Install requirements.txt, then run python Layer3/app.py from the project root. Open http://127.0.0.1:5000. See README for training and evaluation."
+    "run": "Install requirements.txt, then run python Layer3/app.py from the project root. Open http://127.0.0.1:5000. See README for training and evaluation.",
+    "report": "https://github.com/ShanShahidAI/dinesense-ai/blob/main/Documentation/final-report.pdf",
+    "presentation": "https://github.com/ShanShahidAI/dinesense-ai/blob/main/Presentation/dinesense-ai-final.pptx"
   },
   {
     "id": "acadinsight",
@@ -126,6 +140,21 @@
     "role": "Collaborative PFAI project; Shan is assigned maintenance and review of Layer2 data and ML artifacts. Individual historical authorship is not independently reconstructed.",
     "media": [
       {
+        "src": "https://raw.githubusercontent.com/ShanShahidAI/acadinsight-pfai/main/Layer2/figures/classification/comparison.png",
+        "caption": "Actual classification model comparison",
+        "kind": "Real project artifact"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/ShanShahidAI/acadinsight-pfai/main/Layer2/figures/regression/actual_vs_predicted.png",
+        "caption": "Actual regression predictions versus target",
+        "kind": "Real project artifact"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/ShanShahidAI/acadinsight-pfai/main/Layer2/figures/classification/confusion_matrix.png",
+        "caption": "Actual classification confusion matrix",
+        "kind": "Real project artifact"
+      },
+      {
         "src": "assets/preview-acadinsight.webp",
         "caption": "Earlier source-based illustration; not a screenshot of the current ML dashboard",
         "kind": "Source-based illustration"
@@ -148,7 +177,9 @@
     "limitations": "Educational dataset and project-specific grade bands; no causal claims or official university grade predictions. The independent models may disagree. Local prototype; latest tests not rerun during this audit.",
     "year": "2026",
     "featured": true,
-    "run": "Install requirements.txt and run python Layer3/app.py from the project root. Open http://127.0.0.1:5000. See README for notebook and training."
+    "run": "Install requirements.txt and run python Layer3/app.py from the project root. Open http://127.0.0.1:5000. See README for notebook and training.",
+    "demo": "https://acad-insight-ml-project-4y45.vercel.app/",
+    "demoLabel": "Team deployment (availability not independently verified)"
   },
   {
     "id": "signal-city",
@@ -187,7 +218,9 @@
     "limitations": "The HTML simulator is not connected live to the emu8086 process and is not a safety-certified controller.",
     "year": "2026",
     "featured": true,
-    "run": "Open assembly/traffic-signal-controller.asm in emu8086 and demo/signal-city-v5.html separately in a browser."
+    "run": "Open assembly/traffic-signal-controller.asm in emu8086 and demo/signal-city-v5.html separately in a browser.",
+    "report": "https://github.com/ShanShahidAI/traffic-signal-controller/blob/main/docs/technical-report.pdf",
+    "presentation": "https://github.com/ShanShahidAI/traffic-signal-controller/blob/main/presentation/signal-city-v5.pptx"
   },
   {
     "id": "library",
@@ -428,7 +461,7 @@
   {
     "id": "pfai-labs",
     "title": "Programming for AI Labs",
-    "short": "Python learning portfolio including numerical computing, pandas, plots, classification and regression notebooks.",
+    "short": "13 conducted lab weeks and three assignments covering Python, data analysis and machine learning.",
     "repository": "https://github.com/ShanShahidAI/Shan-72387-Programing-for-AI",
     "category": "coursework",
     "status": "Source collection",
@@ -458,7 +491,16 @@
         "kind": "Real project artifact"
       }
     ],
-    "metrics": [],
+    "metrics": [
+      {
+        "value": "13/13",
+        "label": "Conducted lab weeks documented"
+      },
+      {
+        "value": "3",
+        "label": "Assignments"
+      }
+    ],
     "limitations": "Learning collection; not all tasks have hosted demos.",
     "year": "2026",
     "featured": false,
@@ -593,5 +635,58 @@
     "year": "2026",
     "featured": false,
     "run": "Open lab-01/visualizer/array-insertion.html in the browser."
+  },
+  {
+    "id": "pf-labs",
+    "title": "Programming Fundamentals Labs",
+    "short": "C++ programming coursework and foundational problem-solving exercises.",
+    "repository": "https://github.com/ShanShahidAI/Shan-72387-BSAI-PF-LAB-TASKs..",
+    "category": "coursework",
+    "status": "Source collection",
+    "features": [
+      "C++ programming practice",
+      "Foundational programming exercises"
+    ],
+    "stack": [
+      "C++",
+      "Programming Fundamentals"
+    ],
+    "role": "Academic coursework repository.",
+    "media": [
+      {
+        "src": "assets/preview-house.webp",
+        "caption": "Representative C++ source illustration, not a lab screenshot",
+        "kind": "Source-based illustration"
+      }
+    ],
+    "metrics": [],
+    "limitations": "Review individual source files for exact exercise coverage.",
+    "year": "2026",
+    "featured": false,
+    "run": "Open the repository and follow its documented exercise instructions."
+  },
+  {
+    "id": "swissnode",
+    "title": "Swissnode — Smart Contracts",
+    "short": "Solidity and Hardhat smart-contract source collection.",
+    "repository": "https://github.com/ShanShahidAI/swissnode",
+    "category": "software",
+    "status": "Source available",
+    "features": [
+      "Solidity token and NFT contracts",
+      "Hardhat deployment scripts and tests"
+    ],
+    "stack": [
+      "Solidity",
+      "Hardhat",
+      "JavaScript"
+    ],
+    "role": "Public repository; individual contribution and deployment history not independently verified.",
+    "media": [],
+    "metrics": [],
+    "limitations": "Compilation, tests and network deployment not independently verified.",
+    "year": "2026",
+    "featured": false,
+    "run": "Review the README, then npm ci and npx hardhat compile/test in an isolated environment."
   }
 ]
