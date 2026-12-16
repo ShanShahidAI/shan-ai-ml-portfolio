@@ -25,6 +25,16 @@
     "role": "Group academic project with Muhammad Salman and Shaheryar Khan; repository documents the implementation and test scope.",
     "media": [
       {
+        "src": "assets/Screenshot_20261216-151649.jpg",
+        "caption": "Actual SmartPark TRACE desktop screenshot; server connection warning visible",
+        "kind": "Real project artifact"
+      },
+      {
+        "src": "assets/Screenshot_20261216-151721.jpg",
+        "caption": "Actual SmartPark TRACE mobile screenshot; connection unavailable",
+        "kind": "Real project artifact"
+      },
+      {
         "src": "https://raw.githubusercontent.com/ShanShahidAI/smartpark-trace/main/Previews/desktop_ccp.png",
         "caption": "Actual SmartPark TRACE desktop CCP screenshot — historical capture, server connection error visible",
         "kind": "Real project artifact"
@@ -76,6 +86,11 @@
     ],
     "role": "AI semester project, group work with Muhammad Salman and Shaheryar Khan.",
     "media": [
+      {
+        "src": "assets/dinesense-ai-overview.webp",
+        "caption": "Actual DineSense AI V2.0 application overview",
+        "kind": "Real project artifact"
+      },
       {
         "src": "https://raw.githubusercontent.com/ShanShahidAI/dinesense-ai/main/Layer2/figures/model_comparison.png",
         "caption": "Actual saved model comparison",
@@ -140,6 +155,11 @@
     "role": "Collaborative PFAI project; Shan is assigned maintenance and review of Layer2 data and ML artifacts. Individual historical authorship is not independently reconstructed.",
     "media": [
       {
+        "src": "assets/acadinsight-dashboard.webp",
+        "caption": "Actual AcadInsight dashboard and academic prediction workspace",
+        "kind": "Real project artifact"
+      },
+      {
         "src": "https://raw.githubusercontent.com/ShanShahidAI/acadinsight-pfai/main/Layer2/figures/classification/comparison.png",
         "caption": "Actual classification model comparison",
         "kind": "Real project artifact"
@@ -203,6 +223,11 @@
     ],
     "role": "COAL semester group project with Muhammad Salman and Shaheryar Khan.",
     "media": [
+      {
+        "src": "assets/Screenshot_20261216-152214.jpg",
+        "caption": "Actual Signal City V5 3D traffic simulation",
+        "kind": "Real project artifact"
+      },
       {
         "src": "assets/preview-signal.webp",
         "caption": "Source-based 8086 assembly preview — not an emulator screenshot",
