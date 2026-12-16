@@ -69,3 +69,7 @@ Six subject collections with snapshot-based lab and assignment coverage, directl
 ## V5 editorial refresh
 
 All 17 catalog entries and existing source assets retained. Adds featured bento grid, project sorting/reset, certificate viewer initialization fix, public GitHub refresh with fallback, and new responsive theme. Original portrait replacements, CV/ZIP refresh, and competition certificate image remain pending. Browser testing is required.
+
+## V6 academic evidence and credential directory
+
+Six subject accordions link to 64 indexed lab folders and nine known assignment folders (counts depend on the documented inventory), with missing/unknown status disclosed. Six Cisco credential records include five recorded issuer links and IDs; C++ Essentials 1 ID remains unrecorded. Competition participation record links are provided. Native details controls, copy ID actions and reduced-motion-aware animations added. Original screenshot/certificate binary uploads remain pending.
