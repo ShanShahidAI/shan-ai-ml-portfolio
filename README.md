@@ -61,3 +61,7 @@ This is an academic learning portfolio. Source repositories and linked documents
 ## V4 refresh
 
 Navy/emerald theme, direct WhatsApp chat, achievements, updated project source links and actual ML figure galleries. New user-supplied project screenshots and CV/ZIP refresh remain pending; production browser testing is required. Nexcon AMD is not presented as a verified achievement without evidence.
+
+## Academic progress
+
+Six subject collections with snapshot-based lab and assignment coverage, directly linked to their repositories. Counts are documented as conducted, supplied or unknown rather than inventing a completion denominator. Separate V4 deployment requested in ShanShahidAI Vercel team; old deployment retained.
